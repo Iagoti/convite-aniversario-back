@@ -23,7 +23,7 @@ class ConfirmacaoServiceTest {
         var evento = new Evento(1L, "Isabella", "1 ano", "18 de Julho", "16:00",
                 "Mensagem", "Salão", "Rua", null, "video.mp4", List.of());
         var entrada = new ConfirmacaoPresenca(null, null, "  Maria  ", " 71999999999 ",
-                2, null, null, null);
+                2, null, null);
         when(eventoService.buscarAtual()).thenReturn(evento);
         when(repository.salvar(org.mockito.ArgumentMatchers.any())).thenAnswer(invocation -> invocation.getArgument(0));
 
@@ -52,6 +52,6 @@ class ConfirmacaoServiceTest {
 
     private ConfirmacaoPresenca confirmacao(Long id, int pessoas, StatusConfirmacao status) {
         return new ConfirmacaoPresenca(id, 1L, "Convidado", "71999999999",
-                pessoas, null, status, OffsetDateTime.now());
+                pessoas, status, OffsetDateTime.now());
     }
 }
