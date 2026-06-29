@@ -25,7 +25,6 @@ public class ConfirmacaoRepositoryAdapter implements ConfirmacaoRepository {
         entity.nome = domain.nome();
         entity.telefone = domain.telefone();
         entity.quantidadePessoas = domain.quantidadePessoas();
-        entity.observacao = domain.observacao();
         entity.status = domain.status();
         entity.criadoEm = domain.criadoEm();
         return toDomain(repository.save(entity));
@@ -48,6 +47,6 @@ public class ConfirmacaoRepositoryAdapter implements ConfirmacaoRepository {
 
     private ConfirmacaoPresenca toDomain(ConfirmacaoEntity entity) {
         return new ConfirmacaoPresenca(entity.id, entity.eventoId, entity.nome, entity.telefone,
-                entity.quantidadePessoas, entity.observacao, entity.status, entity.criadoEm);
+                entity.quantidadePessoas, entity.status, entity.criadoEm);
     }
 }

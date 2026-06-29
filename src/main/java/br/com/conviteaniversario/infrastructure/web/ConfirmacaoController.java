@@ -23,7 +23,7 @@ public class ConfirmacaoController {
     @ResponseStatus(HttpStatus.CREATED)
     public ConfirmacaoPresenca confirmar(@Valid @RequestBody ConfirmacaoRequest request) {
         return service.confirmar(new ConfirmacaoPresenca(null, null, request.nome(), request.telefone(),
-                request.quantidadePessoas(), request.observacao(), null, null));
+                request.quantidadePessoas(), null, null));
     }
 
     @GetMapping

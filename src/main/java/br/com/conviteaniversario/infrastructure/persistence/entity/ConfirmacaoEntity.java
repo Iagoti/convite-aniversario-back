@@ -19,7 +19,6 @@ public class ConfirmacaoEntity {
     public String telefone;
     @Column(name = "quantidade_pessoas", nullable = false)
     public Integer quantidadePessoas;
-    public String observacao;
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
     public StatusConfirmacao status;

@@ -25,7 +25,7 @@ public class ConfirmacaoService {
     public ConfirmacaoPresenca confirmar(ConfirmacaoPresenca dados) {
         var evento = eventoService.buscarAtual();
         return repository.salvar(new ConfirmacaoPresenca(null, evento.id(), dados.nome().trim(),
-                dados.telefone().trim(), dados.quantidadePessoas(), dados.observacao(),
+                dados.telefone().trim(), dados.quantidadePessoas(),
                 StatusConfirmacao.CONFIRMADO, OffsetDateTime.now()));
     }
 
@@ -39,7 +39,7 @@ public class ConfirmacaoService {
         var atual = repository.buscarPorId(id)
                 .orElseThrow(() -> new RecursoNaoEncontradoException("Confirmação não encontrada"));
         return repository.salvar(new ConfirmacaoPresenca(atual.id(), atual.eventoId(), atual.nome(),
-                atual.telefone(), atual.quantidadePessoas(), atual.observacao(),
+                atual.telefone(), atual.quantidadePessoas(),
                 StatusConfirmacao.CANCELADO, atual.criadoEm()));
     }
 

@@ -4,5 +4,5 @@ import java.time.OffsetDateTime;
 
 public record ConfirmacaoPresenca(
         Long id, Long eventoId, String nome, String telefone, Integer quantidadePessoas,
-        String observacao, StatusConfirmacao status, OffsetDateTime criadoEm) {
+        StatusConfirmacao status, OffsetDateTime criadoEm) {
 }
