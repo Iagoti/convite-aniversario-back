@@ -1,0 +1,11 @@
+.git
+.github
+.idea
+.vscode
+target
+.env
+.DS_Store
+**/.DS_Store
+*.iml
+README.md
+docker-compose.yml
